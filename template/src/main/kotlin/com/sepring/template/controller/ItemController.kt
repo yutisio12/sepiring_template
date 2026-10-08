@@ -46,7 +46,7 @@ private fun Item.toResponse() = ItemResponse(
 
 @RestController
 @RequestMapping("/api/v1/items")
-@Tag(name = "Items", description = "Template — requires Bearer JWT")
+@Tag(name = "Items", description = "Template — requires Bearer JWT Auth")
 @SecurityRequirement(name = "bearer")
 class ItemController(private val itemService: ItemService) {
 
