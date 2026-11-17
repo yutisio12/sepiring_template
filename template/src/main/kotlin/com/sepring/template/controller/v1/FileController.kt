@@ -41,7 +41,7 @@ private fun FileRecord.toResponse() = FileResponse(
 
 @RestController
 @RequestMapping("/api/v1/files")
-@Tag(name = "Files", description = "File upload and management")
+@Tag(name = "Files", description = "File upload and management!")
 @SecurityRequirement(name = "bearer-jwt")
 class FileController(
     private val fileService: FileService
